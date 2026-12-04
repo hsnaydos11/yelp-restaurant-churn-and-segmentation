@@ -111,29 +111,11 @@ Bu çalışmada [Yelp Open Dataset](https://www.yelp.com/dataset) kullanılmış
 
 ---
 
-## İletişim
+## 👥 Proje Ekibi ve İletişim
 
-**Ad Soyad** — *Veri Analisti / Veri Bilimci*
+Bu çalışma **Çınar Dostay**, **Ömer Faruk İnan** ve **Hasan Aydos** tarafından uçtan uca veri analitiği ve makine öğrenmesi bitirme projesi olarak hazırlanmıştır.
 
-Proje hakkında sorularınız, geri bildirimleriniz veya iş birliği teklifleriniz için aşağıdaki kanallardan ulaşabilirsiniz:
-
-<p>
-  <a href="https://WEB_SITENIZ.com" target="_blank">
-    <img src="https://img.shields.io/badge/Website-WEB__SITENIZ.com-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://www.linkedin.com/in/KULLANICI_ADINIZ" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Profilim-0A66C2?style=flat-square" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/KULLANICI_ADINIZ" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-KULLANICI__ADINIZ-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.kaggle.com/KULLANICI_ADINIZ" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-Profilim-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-  <a href="https://medium.com/@KULLANICI_ADINIZ" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-Yaz%C4%B1lar%C4%B1m-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="mailto:EPOSTA_ADRESINIZ@ornek.com">
-    <img src="https://img.shields.io/badge/Email-EPOSTA__ADRESINIZ@ornek.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+- **Hasan Aydos** — *Computer Engineer | Data Scientist & AI Researcher*
+- 🌐 **Portfolyo:** [hasanaydos.com.tr](https://hasanaydos.com.tr)
+- 💼 **LinkedIn:** [linkedin.com/in/hasan-aydos-65306b257](https://www.linkedin.com/in/hasan-aydos-65306b257)
+- 💻 **GitHub:** [github.com/hsnaydos11](https://github.com/hsnaydos11)
